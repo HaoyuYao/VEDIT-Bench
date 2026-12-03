@@ -74,10 +74,14 @@ Replace the example model name and task ID with your own.
 ## 📝 Citation
 
 ```bibtex
-@article{yao2026veditbench,
-  title={VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions},
-  author={Yao, Haoyu and Lin, Chenguo and Xiang, Yike and Du, Ruize and Ran, Fengyuan and Hu, Qingmiao and Duan, Xuesong and Mu, Yadong},
-  year={2026}
+@misc{yao2026veditbenchunifiedbenchmarkevaluating,
+      title={VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions}, 
+      author={Haoyu Yao and Chenguo Lin and Yike Xiang and Ruize Du and Fengyuan Ran and Qingmiao Hu and Xuesong Duan and Yadong Mu},
+      year={2026},
+      eprint={2611.38660},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2611.38660}, 
 }
 ```
 
